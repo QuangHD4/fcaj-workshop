@@ -5,53 +5,22 @@ weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 1 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Understand FCAJ rules and prepare an AWS account.
+* Introduce cloud-native service groups, global infrastructure, the Console and Linux/WSL.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| Monday | - Read the FCAJ program rules and note the schedule, attendance and reporting requirements.<br>- Explore Cloud Journey and watch both getting-started videos. | 2026-09-14 | 2026-09-14 | [Program rules](https://hcm-rules.awsfcaj.com/)<br>[Cloud Journey](https://cloudjourney.awsfcaj.com/)<br>[Getting started video 1](https://www.youtube.com/watch?v=LTH9m4HkeYY)<br>[Getting started video 2](https://www.youtube.com/watch?v=OGYEXGy8ca4) |
+| Tuesday | - Arrange a suitable payment card and set up the AWS account; review account verification and sign-in security. | 2026-09-15 | 2026-09-15 | [AWS account lab](https://000001.awsfcaj.com/) |
+| Wednesday | - Review cloud computing fundamentals and the shared-responsibility model.<br>- Map compute, storage, database and networking services to a cloud-native application. | 2026-09-16 | 2026-09-16 | [Cloud Journey](https://cloudjourney.awsfcaj.com/) |
+| Thursday | - Learn how Regions, Availability Zones and edge locations relate to one another.<br>- Sketch a simple scalable cloud-native design and identify availability considerations. | 2026-09-17 | 2026-09-17 | [Global infrastructure video](https://www.youtube.com/watch?v=mMGMEC66je0) |
+| Friday | - Explore the AWS Management Console, select a Region and locate core services.<br>- Set up or review Linux on WSL and practice opening a shell. | 2026-09-18 | 2026-09-18 | [WSL documentation](https://learn.microsoft.com/en-us/windows/wsl/install) |
 
 ### Week 1 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Expected: a foundation for navigating AWS and relating services to a basic cloud-native design.

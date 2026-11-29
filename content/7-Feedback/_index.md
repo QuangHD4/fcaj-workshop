@@ -6,42 +6,40 @@ chapter: false
 pre: " <b> 7. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
-
-> Here, you can freely share your personal opinions about your experience participating in the First Cloud AI Journey program. This will help the FCAJ team improve any shortcomings based on the following aspects:
-
 ### Overall Evaluation
 
-**1. Working Environment**  
-The working environment is very friendly and open. FCAJ members are always willing to help whenever I encounter difficulties, even outside working hours. The workspace is tidy and comfortable, helping me focus better. However, I think it would be nice to have more social gatherings or team bonding activities to strengthen relationships.
+**1. Working Environment**
 
-**2. Support from Mentor / Team Admin**  
-The mentor provides very detailed guidance, explains clearly when I don’t understand, and always encourages me to ask questions. The admin team supports administrative tasks, provides necessary documents, and creates favorable conditions for me to work effectively. I especially appreciate that the mentor allows me to try and solve problems myself instead of just giving the answer.
+I appreciated having a comfortable place to work and study. It gave me space to focus on learning and working on the TINA project with my team.
 
-**3. Relevance of Work to Academic Major**  
-The tasks I was assigned align well with the knowledge I learned at university, while also introducing me to new areas I had never encountered before. This allowed me to both strengthen my foundational knowledge and gain practical skills.
+**2. Support from Mentor / Team Admin**
 
-**4. Learning & Skill Development Opportunities**  
-During the internship, I learned many new skills such as using project management tools, teamwork skills, and professional communication in a corporate environment. The mentor also shared valuable real-world experiences that helped me better plan my career path.
+The mentors were encouraging towards newcomers like us. Whether they were guiding us on project ideas or listening to our concerns about the current tech job market, I felt supported. I think I could have taken more initiative to reach out and learn from them during the program.
 
-**5. Company Culture & Team Spirit**  
-The company culture is very positive: everyone respects each other, works seriously but still keeps things enjoyable. When there are urgent projects, everyone works together and supports one another regardless of their position. This made me feel like a real part of the team, even as an intern.
+**3. Relevance of Work to Academic Major**
 
-**6. Internship Policies / Benefits**  
-The company provides an internship allowance and offers flexible working hours when needed. In addition, having the opportunity to join internal training sessions is a big plus.
+Working on TINA gave me an opportunity to develop an agentic application related to my AI major. At the same time, learning about AWS and the cloud helped me see how my field connects with cloud architecture. I found the AWS Well-Architected Framework, especially the Machine Learning Lens, relevant to my future work.
 
----
+**4. Learning & Skill Development Opportunities**
+
+I learned more about cloud computing and developing agentic applications, including learning from how other people approached their work. I also improved my communication and analysis skills. Developing with coding agents was challenging because I am still building the experience needed to use them effectively, and it showed me an area I need to keep working on.
+
+**5. Company Culture & Team Spirit**
+
+Working with my team helped me learn to raise issues earlier and seek consensus, so everyone knows what others are working on and we can avoid overlapping work. The mentors' encouraging attitude also made the program feel supportive for people who are still learning.
+
+**6. Internship Policies / Benefits**
+
+I appreciated having a place to work and study, as well as the opportunity to learn through the program and work on a shared project.
 
 ### Additional Questions
-- What did you find **most satisfying** during your internship?  
-- What do you think the company **should improve** for future interns?  
-- If recommending to a friend, would you **suggest they intern here**? Why or why not?  
 
----
+- **What did you find most satisfying during your internship?** Having the opportunity to work on TINA while learning about AWS and agentic applications, with encouragement from the mentors.
+- **What do you think the company should improve for future interns?** More directed guidance for participants majoring in AI could help them connect the cloud material with their field and decide what to focus on.
+- **If recommending to a friend, would you suggest they intern here? Why or why not?** Yes. I would recommend the program to someone interested in learning about cloud computing and working on a project in a supportive environment.
 
 ### Suggestions & Expectations
-- Do you have any suggestions to improve the internship experience?  
-- Would you like to continue this program in the future?  
-- Any other comments (free sharing):
+
+- **Do you have any suggestions to improve the internship experience?** Offer more directed guidance for AI majors, such as a clearer learning path connecting AI topics with AWS services and architecture.
+- **Would you like to continue this program in the future?** I would probably continue participating in the future.
+- **Any other comments (free sharing):** I appreciate the mentors' encouragement and the opportunity to learn alongside my team.

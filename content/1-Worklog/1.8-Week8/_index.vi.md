@@ -5,55 +5,23 @@ weight: 1
 chapter: false
 pre: " <b> 1.8. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 8:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Dành nửa thời gian mỗi ngày trong tuần để phát triển TINA cục bộ.
+* Ôn Kiro, tính sẵn sàng và tìm hiểu CI/CD, IaC, ECS, ECR.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| Thứ 2 | - 📝 **TODO**: Bổ sung công việc phát triển trên máy cục bộ của TINA trong ngày.<br>- (1 giờ) Tiếp tục tìm hiểu Kiro và cách đánh giá các gợi ý của công cụ.<br>- (1 giờ) Ôn tính sẵn sàng Multi-AZ, cô lập lỗi và phục hồi. | 2026-11-02 | 2026-11-02 | [Tài liệu Kiro](https://kiro.dev/docs/)<br>[Khung Well-Architected](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html) |
+| Thứ 3 | - 📝 **TODO**: Bổ sung công việc phát triển trên máy cục bộ của TINA trong ngày.<br>- (1 giờ) Làm quen các giai đoạn CI/CD và mục đích của tự động hóa phát hành.<br>- (1 giờ) Làm quen hạ tầng dưới dạng mã và template CloudFormation. | 2026-11-03 | 2026-11-03 | [Lab CI/CD](https://000017.awsfcaj.com/)<br>[Lab CloudFormation](https://000037.awsfcaj.com/) |
+| Thứ 4 | - 📝 **TODO**: Bổ sung công việc phát triển trên máy cục bộ của TINA trong ngày.<br>- (1 giờ) Xem các bước lab pipeline và xác định giai đoạn mã nguồn, build và triển khai.<br>- (1 giờ) Xem một template CloudFormation đơn giản và các bước lab phù hợp. | 2026-11-04 | 2026-11-04 | [Lab CI/CD](https://000017.awsfcaj.com/)<br>[Lab CloudFormation](https://000037.awsfcaj.com/) |
+| Thứ 5 | - 📝 **TODO**: Bổ sung công việc phát triển trên máy cục bộ của TINA trong ngày.<br>- (1 giờ) Làm quen ECS cluster, task definition và service.<br>- (1 giờ) Làm quen ECR như nơi lưu trữ container image. | 2026-11-05 | 2026-11-05 | [Lab ECS và ECR](https://000016.awsfcaj.com/) |
+| Thứ 6 | - 📝 **TODO**: Bổ sung công việc phát triển trên máy cục bộ của TINA trong ngày.<br>- (1 giờ) Xem các phần phù hợp trong lab triển khai ECS.<br>- (1 giờ) Xem bước đưa image lên ECR và mối liên hệ với ECS. | 2026-11-06 | 2026-11-06 | [Lab ECS và ECR](https://000016.awsfcaj.com/) |
 
 ### Kết quả đạt được tuần 8:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Kết quả dự kiến: phác thảo quy trình container và phát hành tự động cơ bản.
+* Cần bổ sung công việc TINA cục bộ vào các TODO theo ngày.

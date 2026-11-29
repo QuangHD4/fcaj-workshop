@@ -5,55 +5,22 @@ weight: 1
 chapter: false
 pre: " <b> 1.7. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 7:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Tìm hiểu CloudWatch, CloudTrail, WAF và ElastiCache.
+* Làm quen Well-Architected, tính sẵn sàng và Kiro.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| Thứ 2 | - Làm quen CloudWatch metric, log và alarm.<br>- Làm quen CloudTrail và mục đích ghi nhận hoạt động API trên AWS. | 2026-10-26 | 2026-10-26 | [Lab CloudWatch](https://000008.awsfcaj.com/)<br>[Tài liệu CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html) |
+| Thứ 3 | - Xem các bước lab CloudWatch về giám sát và cảnh báo.<br>- Xem sự kiện CloudTrail mẫu và phân biệt bản ghi kiểm toán với metric vận hành. | 2026-10-27 | 2026-10-27 | [Lab CloudWatch](https://000008.awsfcaj.com/)<br>[Tài liệu CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html) |
+| Thứ 4 | - Tìm hiểu AWS WAF, web ACL và các quy tắc lọc yêu cầu phổ biến.<br>- Làm quen caching và các trường hợp sử dụng Amazon ElastiCache. | 2026-10-28 | 2026-10-28 | [Lab AWS WAF](https://000026.awsfcaj.com/)<br>[Lab ElastiCache](https://000061.awsfcaj.com/) |
+| Thứ 5 | - Xem các bước lab WAF và cách web ACL đánh giá yêu cầu.<br>- Xem các phần phù hợp của lab ElastiCache và cách truy cập cache. | 2026-10-29 | 2026-10-29 | [Lab AWS WAF](https://000026.awsfcaj.com/)<br>[Lab ElastiCache](https://000061.awsfcaj.com/) |
+| Thứ 6 | - Tìm hiểu nguyên tắc Well-Architected, tính sẵn sàng Multi-AZ và khả năng chịu lỗi.<br>- Làm quen Kiro và tìm hiểu một quy trình phát triển có trợ lý đơn giản. | 2026-10-30 | 2026-10-30 | [Khung Well-Architected](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html)<br>[Tài liệu Kiro](https://kiro.dev/docs/) |
 
 ### Kết quả đạt được tuần 7:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Kết quả dự kiến: phân biệt giám sát với ghi log kiểm toán và nhận diện các mô hình bảo mật, caching, phục hồi cơ bản.

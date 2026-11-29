@@ -5,55 +5,22 @@ weight: 1
 chapter: false
 pre: " <b> 1.4. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 4:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Thực hành lưu trữ, Linux và tìm hiểu Auto Scaling, mạng VPC.
+* Làm quen RDS và Docker.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| Thứ 2 | - Thực hành các bước EBS, snapshot phù hợp trong lab EC2 và ôn các lựa chọn lưu trữ dài hạn của S3.<br>- Thực hành tiến trình Linux, mạng cơ bản và khái niệm SSH trong WSL. | 2026-10-05 | 2026-10-05 | [Lab EC2](https://000004.awsfcaj.com/)<br>[Các lớp lưu trữ S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/storage-class-intro.html)<br>[Tài liệu WSL](https://learn.microsoft.com/en-us/windows/wsl/install) |
+| Thứ 3 | - Tìm hiểu cách EC2 Auto Scaling đáp ứng thay đổi về nhu cầu ứng dụng.<br>- Làm quen VPC, dải địa chỉ IP và subnet công khai/riêng tư. | 2026-10-06 | 2026-10-06 | [Lab Auto Scaling](https://000006.awsfcaj.com/)<br>[Lab VPC](https://000003.awsfcaj.com/) |
+| Thứ 4 | - Xem các phần phù hợp của lab Auto Scaling và ôn chính sách mở rộng.<br>- Tiếp tục tìm hiểu subnet và route table của VPC qua video được cung cấp. | 2026-10-07 | 2026-10-07 | [Lab Auto Scaling](https://000006.awsfcaj.com/)<br>[Lab VPC](https://000003.awsfcaj.com/)<br>[Video VPC](https://www.youtube.com/watch?v=3FumWkHSusY) |
+| Thứ 5 | - Thực hành các bước lab VPC về định tuyến và security group.<br>- Làm quen Amazon RDS, cơ sở dữ liệu quan hệ được quản lý và các lựa chọn triển khai. | 2026-10-08 | 2026-10-08 | [Lab VPC](https://000003.awsfcaj.com/)<br>[Lab RDS](https://000005.awsfcaj.com/) |
+| Thứ 6 | - Xem các bước lab RDS về tạo và kết nối cơ sở dữ liệu.<br>- Làm quen Docker image, container và quy trình chạy container cục bộ. | 2026-10-09 | 2026-10-09 | [Lab RDS](https://000005.awsfcaj.com/)<br>[Lab Docker](https://000015.awsfcaj.com/) |
 
 ### Kết quả đạt được tuần 4:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Kết quả dự kiến: giải thích các lựa chọn cơ bản về mở rộng, VPC, cơ sở dữ liệu quan hệ và vai trò của Docker.

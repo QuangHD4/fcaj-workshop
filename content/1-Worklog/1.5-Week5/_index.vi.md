@@ -5,55 +5,23 @@ weight: 1
 chapter: false
 pre: " <b> 1.5. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 5:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Dành thời gian cho ý tưởng TINA và tiếp tục thực hành Docker.
+* So sánh nền tảng cơ sở dữ liệu quan hệ và NoSQL.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| Thứ 2 | - 📝 **TODO**: Bổ sung công việc hình thành ý tưởng của TINA trong ngày.<br>- Tiếp tục Docker bằng cách tải image và chạy một container đơn giản. | 2026-10-12 | 2026-10-12 | [Lab Docker](https://000015.awsfcaj.com/) |
+| Thứ 3 | - 📝 **TODO**: Bổ sung công việc hình thành ý tưởng của TINA trong ngày.<br>- Thực hành các lệnh quản lý vòng đời container, log và volume lưu trữ. | 2026-10-13 | 2026-10-13 | [Lab Docker](https://000015.awsfcaj.com/) |
+| Thứ 4 | - 📝 **TODO**: Bổ sung công việc hình thành ý tưởng của TINA trong ngày.<br>- Tìm hiểu Dockerfile và tạo một image ví dụ đơn giản. | 2026-10-14 | 2026-10-14 | [Lab Docker](https://000015.awsfcaj.com/) |
+| Thứ 5 | - 📝 **TODO**: Bổ sung công việc hình thành ý tưởng của TINA trong ngày.<br>- Ôn cấu hình container và xử lý lỗi của một ví dụ Docker cục bộ. | 2026-10-15 | 2026-10-15 | [Lab Docker](https://000015.awsfcaj.com/) |
+| Thứ 6 | - So sánh RDS và Aurora ở mức khái niệm, bao gồm các lựa chọn về tính sẵn sàng.<br>- Làm quen DynamoDB table, khóa và cách truy cập dữ liệu NoSQL. | 2026-10-16 | 2026-10-16 | [Lab RDS](https://000005.awsfcaj.com/)<br>[Lab DynamoDB](https://000060.awsfcaj.com/) |
 
 ### Kết quả đạt được tuần 5:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Kết quả dự kiến: hiểu quy trình Docker cơ bản và khái niệm RDS, Aurora, DynamoDB.
+* Cần bổ sung chi tiết ý tưởng TINA vào các TODO theo ngày.

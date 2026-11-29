@@ -5,53 +5,22 @@ weight: 1
 chapter: false
 pre: " <b> 1.3. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 3 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Continue S3 and EC2 learning and compare storage options.
+* Attend AWS Cloud & AI Day and continue AI and Linux fundamentals.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| Monday | - Continue the S3 lab and review object access and cleanup.<br>- Introduce EC2 instances, AMIs and the role of virtual machines. | 2026-09-28 | 2026-09-28 | [S3 bucket lab (CloudFront workshop)](https://000094.awsfcaj.com/)<br>[EC2 lab](https://000004.awsfcaj.com/) |
+| Tuesday | - Attend AWS Cloud & AI Day. | 2026-09-29 | 2026-09-29 |  |
+| Wednesday | - Follow selected EC2 lab steps to launch and connect to an instance.<br>- Learn agentic-app concepts: goals, model responses, tools and human oversight. | 2026-09-30 | 2026-09-30 | [EC2 lab](https://000004.awsfcaj.com/)<br>[Agentic AI overview](https://aws.amazon.com/what-is/agentic-ai/) |
+| Thursday | - Continue Bedrock fundamentals with model selection, prompts and example use cases.<br>- Practice Linux users, permissions and shell access; revisit a read-only AWS CLI command. | 2026-10-01 | 2026-10-01 | [Amazon Bedrock overview](https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html)<br>[WSL documentation](https://learn.microsoft.com/en-us/windows/wsl/install)<br>[AWS CLI lab](https://000011.awsfcaj.com/) |
+| Friday | - Revisit SageMaker workflows and the role of S3 in preparing machine-learning data.<br>- Compare EBS volumes and snapshots with S3 Glacier archival storage. | 2026-10-02 | 2026-10-02 | [SageMaker getting started tutorials](https://aws.amazon.com/sagemaker/ai/getting-started/)<br>[EC2 lab](https://000004.awsfcaj.com/)<br>[S3 storage classes](https://docs.aws.amazon.com/AmazonS3/latest/userguide/storage-class-intro.html) |
 
 ### Week 3 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Expected: relate S3 and EC2 to EBS and Glacier, and outline a basic agentic application.

@@ -1,125 +1,83 @@
 ---
 title: "Event 1"
-date: 2024-01-01
+date: 2026-09-27
 weight: 1
 chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
+# Bài thu hoạch: "FCAJ Kickoff"
 
-# Bài thu hoạch “GenAI-powered App-DB Modernization workshop”
+Tôi tham dự FCAJ Kickoff từ **9:00 đến 11:45 ngày 27/09/2026** tại văn phòng AWS Việt Nam, tầng 26, tòa nhà Bitexco Financial Tower, số 2 Hải Triều, Thành phố Hồ Chí Minh.
 
-### Mục Đích Của Sự Kiện
+### Mục tiêu sự kiện
 
-- Chia sẻ best practices trong thiết kế ứng dụng hiện đại
-- Giới thiệu phương pháp DDD và event-driven architecture
-- Hướng dẫn lựa chọn compute services phù hợp
-- Giới thiệu công cụ AI hỗ trợ development lifecycle
+- Tìm hiểu thêm về AWS Cloud và các ứng dụng thực tế của AI tạo sinh.
+- Khám phá xu hướng AI agent và cách ứng dụng agent để giải quyết vấn đề thực tế.
+- Gặp gỡ diễn giả từ cộng đồng FCAJ, AWS Việt Nam và CMC Global, đồng thời kết nối với những người cùng quan tâm đến Cloud và AI.
 
-### Danh Sách Diễn Giả
+### Diễn giả
 
-- **Jignesh Shah** - Director, Open Source Databases
-- **Erica Liu** - Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** - Assc. Specialist SA, Serverless Amazon Web Services
+- **Thien Lu** – Program Manager, FCAJ.
+- **Nguyen Gia Hung** – Head of Solutions Architect, AWS Việt Nam.
+- **Truong Bui** – Tech Lead, CMC Global.
 
-### Nội Dung Nổi Bật
+### Nội dung nổi bật
 
-#### Đưa ra các ảnh hưởng tiêu cực của kiến trúc ứng dụng cũ
+#### Chào mừng và truyền cảm hứng
 
-- Thời gian release sản phẩm lâu → Mất doanh thu/bỏ lỡ cơ hội
-- Hoạt động kém hiệu quả → Mất năng suất, tốn kém chi phí
-- Không tuân thủ các quy định về bảo mật → Mất an ninh, uy tín
+Phần mở đầu đặt hành trình học tập trong bối cảnh thị trường công nghệ đang thay đổi. Buổi chia sẻ gợi mở để sinh viên suy nghĩ về lý do tham gia, những kỹ năng doanh nghiệp cần và cách chủ động với việc học của mình.
 
-#### Chuyển đổi sang kiến trúc ứng dụng mới - Microservice Architecture
+- Kiến thức Cloud và AI có giá trị hơn khi được gắn với dự án thực tế và sự hiểu biết về vấn đề dự án cần giải quyết.
+- Thực hành đều đặn, giữ sự tò mò và giao tiếp với mọi người giúp sinh viên chuẩn bị cho một ngành thay đổi nhanh.
+- Cộng đồng FCAJ là nơi học cùng bạn bè và lắng nghe góc nhìn từ những người đang làm việc trong ngành.
 
-Chuyển đổi thành hệ thống modular – từng chức năng là một **dịch vụ độc lập** giao tiếp với nhau qua **sự kiện** với 3 trụ cột cốt lõi:
+#### Chia sẻ dự án: plugin AI agent hỗ trợ báo lỗi
 
-- **Queue Management**: Xử lý tác vụ bất đồng bộ
-- **Caching Strategy:** Tối ưu performance
-- **Message Handling:** Giao tiếp linh hoạt giữa services
+Một dự án được chia sẻ xuất phát từ vấn đề của các nhóm làm việc phân tán: khách hàng và đội phát triển có thể ở các múi giờ khác nhau, nên khách hàng cần báo lỗi khi đội phát triển đang nghỉ. Phần trình bày giới thiệu một **plugin AI agent hỗ trợ báo lỗi** và cách suy nghĩ về việc ứng dụng AI vào khoảng trống này.
 
-#### Domain-Driven Design (DDD)
+- Bài toán bắt đầu từ nhu cầu phối hợp thực tế: thông tin lỗi vẫn cần được ghi nhận hữu ích khi đội phát triển chưa thể phản hồi.
+- Ví dụ cho thấy AI agent có thể được xem là một phần của quy trình lớn hơn giữa khách hàng và lập trình viên.
+- Tôi cũng suy nghĩ thêm về những thông tin cần có trong một báo cáo lỗi và cách lập trình viên xem xét, xử lý tiếp theo.
 
-- **Phương pháp 4 bước**: Xác định domain events → sắp xếp timeline → identify actors → xác định bounded contexts
-- **Case study bookstore**: Minh họa cách áp dụng DDD thực tế
-- **Context mapping**: 7 patterns tích hợp bounded contexts
+### Bài học rút ra
 
-#### Event-Driven Architecture
+#### Biến kiến thức thành kinh nghiệm thực tế
 
-- **3 patterns tích hợp**: Publish/Subscribe, Point-to-point, Streaming
-- **Lợi ích**: Loose coupling, scalability, resilience
-- **So sánh sync vs async**: Hiểu rõ trade-offs (sự đánh đổi)
+Hiểu khái niệm là bước khởi đầu; áp dụng chúng vào một vấn đề nhỏ, rõ ràng giúp tôi nhận ra cả giá trị lẫn giới hạn của giải pháp. Thực hiện dự án và giải thích các lựa chọn của mình là cách tốt để chuẩn bị cho công việc trong lĩnh vực Cloud và AI.
 
-#### Compute Evolution
+#### Bắt đầu từ con người và vấn đề
 
-- **Shared Responsibility Model**: Từ EC2 → ECS → Fargate → Lambda
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value
-- **Functions vs Containers**: Criteria lựa chọn phù hợp
+Ví dụ về báo lỗi cho thấy nhu cầu của khách hàng và đội phát triển cần định hướng cho giải pháp AI. Agent hữu ích hơn khi vai trò của nó trong quy trình rõ ràng và nhóm có thể kiểm tra kết quả.
 
-#### Amazon Q Developer
+### Ứng dụng vào công việc
 
-- **SDLC automation**: Từ planning đến maintenance
-- **Code transformation**: Java upgrade, .NET modernization
-- **AWS Transform agents**: VMware, Mainframe, .NET migration
+- **Xây dựng có mục tiêu:** Chọn một bài toán Cloud hoặc AI thực tế, chia thành các phần nhỏ và ghi lại những điều học được trong quá trình thực hiện.
+- **Cải thiện cách báo lỗi:** Nêu hành vi mong đợi, hành vi thực tế và các bước tái hiện; cân nhắc nơi AI có thể hỗ trợ sắp xếp thông tin.
+- **Tiếp tục học cùng cộng đồng:** Chủ động đặt câu hỏi, trao đổi phản hồi và học từ bạn bè, người hướng dẫn để cải thiện công việc.
 
-### Những Gì Học Được
+### Trải nghiệm sự kiện
 
-#### Tư Duy Thiết Kế
+Buổi kickoff là dịp hữu ích để tôi làm quen với những con người và ý tưởng phía sau FCAJ. Góc nhìn từ các diễn giả giúp tôi liên hệ mục tiêu học tập với thực tế của thị trường công nghệ.
 
-- **Business-first approach**: Luôn bắt đầu từ business domain, không phải technology
-- **Ubiquitous language**: Importance của common vocabulary giữa business và tech teams
-- **Bounded contexts**: Cách identify và manage complexity trong large systems
+#### Học từ một bài toán thực tế
 
-#### Kiến Trúc Kỹ Thuật
+- Dự án báo lỗi giúp tôi hiểu AI agent dễ dàng hơn qua một vấn đề giao tiếp cụ thể.
+- Phần chia sẻ khuyến khích tôi cân nhắc cả khả năng kỹ thuật lẫn sự phối hợp giữa khách hàng và đội phát triển.
 
-- **Event storming technique**: Phương pháp thực tế để mô hình hóa quy trình kinh doanh
-- Sử dụng **Event-driven communication** thay vì synchronous calls
-- **Integration patterns**: Hiểu khi nào dùng sync, async, pub/sub, streaming
-- **Compute spectrum**: Criteria chọn từ VM → containers → serverless
+#### Kết nối với cộng đồng
 
-#### Chiến Lược Hiện Đại Hóa
+- Gặp gỡ những người tham gia khác và lắng nghe người làm trong ngành giúp tôi thấy rõ giá trị của việc học cùng cộng đồng.
+- Phần mở đầu tạo thêm động lực để tôi phát triển kỹ năng Cloud và AI thông qua thực hành và phản hồi.
 
-- **Phased approach**: Không rush, phải có roadmap rõ ràng
-- **7Rs framework**: Nhiều con đường khác nhau tùy thuộc vào đặc điểm của mỗi ứng dụng
-- **ROI measurement**: Cost reduction + business agility
+### Một số hình ảnh sự kiện
 
-### Ứng Dụng Vào Công Việc
+![Những người tham gia FCAJ Kickoff chụp ảnh cùng nhau](/images/4-Event/1-fcaj-kickoff.jpg)
 
-- **Áp dụng DDD** cho project hiện tại: Event storming sessions với business team
-- **Refactor microservices**: Sử dụng bounded contexts để identify service boundaries
-- **Implement event-driven patterns**: Thay thế một số sync calls bằng async messaging
-- **Serverless adoption**: Pilot AWS Lambda cho một số use cases phù hợp
-- **Try Amazon Q Developer**: Integrate vào development workflow để boost productivity
+*Những người tham gia FCAJ Kickoff chụp ảnh cùng nhau.*
 
-### Trải nghiệm trong event
+![Khoảnh khắc cùng những người tham gia FCAJ Kickoff](/images/4-Event/1-fcaj-kickoff-2.jpg)
 
-Tham gia workshop **“GenAI-powered App-DB Modernization”** là một trải nghiệm rất bổ ích, giúp tôi có cái nhìn toàn diện về cách hiện đại hóa ứng dụng và cơ sở dữ liệu bằng các phương pháp và công cụ hiện đại. Một số trải nghiệm nổi bật:
+*Khoảnh khắc cùng những người tham gia FCAJ Kickoff.*
 
-#### Học hỏi từ các diễn giả có chuyên môn cao
-- Các diễn giả đến từ AWS và các tổ chức công nghệ lớn đã chia sẻ **best practices** trong thiết kế ứng dụng hiện đại.
-- Qua các case study thực tế, tôi hiểu rõ hơn cách áp dụng **Domain-Driven Design (DDD)** và **Event-Driven Architecture** vào các project lớn.
-
-#### Trải nghiệm kỹ thuật thực tế
-- Tham gia các phiên trình bày về **event storming** giúp tôi hình dung cách **mô hình hóa quy trình kinh doanh** thành các domain events.
-- Học cách **phân tách microservices** và xác định **bounded contexts** để quản lý sự phức tạp của hệ thống lớn.
-- Hiểu rõ trade-offs giữa **synchronous và asynchronous communication** cũng như các pattern tích hợp như **pub/sub, point-to-point, streaming**.
-
-#### Ứng dụng công cụ hiện đại
-- Trực tiếp tìm hiểu về **Amazon Q Developer**, công cụ AI hỗ trợ SDLC từ lập kế hoạch đến maintenance.
-- Học cách **tự động hóa code transformation** và pilot serverless với **AWS Lambda**, từ đó nâng cao năng suất phát triển.
-
-#### Kết nối và trao đổi
-- Workshop tạo cơ hội trao đổi trực tiếp với các chuyên gia, đồng nghiệp và team business, giúp **nâng cao ngôn ngữ chung (ubiquitous language)** giữa business và tech.
-- Qua các ví dụ thực tế, tôi nhận ra tầm quan trọng của **business-first approach**, luôn bắt đầu từ nhu cầu kinh doanh thay vì chỉ tập trung vào công nghệ.
-
-#### Bài học rút ra
-- Việc áp dụng DDD và event-driven patterns giúp giảm **coupling**, tăng **scalability** và **resilience** cho hệ thống.
-- Chiến lược hiện đại hóa cần **phased approach** và đo lường **ROI**, không nên vội vàng chuyển đổi toàn bộ hệ thống.
-- Các công cụ AI như Amazon Q Developer có thể **boost productivity** nếu được tích hợp vào workflow phát triển hiện tại.
-
-#### Một số hình ảnh khi tham gia sự kiện
-* Thêm các hình ảnh của các bạn tại đây
-> Tổng thể, sự kiện không chỉ cung cấp kiến thức kỹ thuật mà còn giúp tôi thay đổi cách tư duy về thiết kế ứng dụng, hiện đại hóa hệ thống và phối hợp hiệu quả hơn giữa các team.
+> FCAJ Kickoff giúp tôi xác định rõ hơn lý do theo đuổi việc học Cloud và AI qua thực hành, đồng thời cho thấy một ý tưởng ứng dụng AI agent có thể bắt đầu từ vấn đề thường gặp của một nhóm.

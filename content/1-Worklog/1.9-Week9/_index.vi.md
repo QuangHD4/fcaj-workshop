@@ -5,55 +5,23 @@ weight: 1
 chapter: false
 pre: " <b> 1.9. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 9:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Tiếp tục phân chia thời gian 50/50 giữa phát triển cục bộ và học tập.
+* Tìm hiểu data lake, Glue, Athena, QuickSight, OpenSearch và quy trình agentic.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| Thứ 2 | - 📝 **TODO**: Bổ sung công việc phát triển trên máy cục bộ của TINA trong ngày.<br>- (1 giờ) Làm quen data lake trên S3 và phân biệt dữ liệu thô, dữ liệu đã xử lý.<br>- (1 giờ) Làm quen AWS Glue crawler, catalog và ETL. | 2026-11-09 | 2026-11-09 | [Lab data lake](https://000035.awsfcaj.com/)<br>[Lab Glue và Athena](https://000040.awsfcaj.com/) |
+| Thứ 3 | - 📝 **TODO**: Bổ sung công việc phát triển trên máy cục bộ của TINA trong ngày.<br>- (1 giờ) Xem các bước lab data lake và cách tổ chức dữ liệu.<br>- (1 giờ) Xem ví dụ Glue catalog/ETL trong lab phân tích dữ liệu. | 2026-11-10 | 2026-11-10 | [Lab data lake](https://000035.awsfcaj.com/)<br>[Lab Glue và Athena](https://000040.awsfcaj.com/) |
+| Thứ 4 | - 📝 **TODO**: Bổ sung công việc phát triển trên máy cục bộ của TINA trong ngày.<br>- (1 giờ) Làm quen truy vấn dữ liệu S3 bằng Amazon Athena.<br>- (1 giờ) Làm quen dataset và dashboard trong QuickSight. | 2026-11-11 | 2026-11-11 | [Lab Athena](https://000106.awsfcaj.com/)<br>[Lab QuickSight (workshop data lake)](https://000070.awsfcaj.com/) |
+| Thứ 5 | - 📝 **TODO**: Bổ sung công việc phát triển trên máy cục bộ của TINA trong ngày.<br>- (1 giờ) Xem các bước lab Athena và một truy vấn đơn giản.<br>- (1 giờ) Xem các bước lab QuickSight để tạo biểu đồ cơ bản. | 2026-11-12 | 2026-11-12 | [Lab Athena](https://000106.awsfcaj.com/)<br>[Lab QuickSight (workshop data lake)](https://000070.awsfcaj.com/) |
+| Thứ 6 | - 📝 **TODO**: Bổ sung công việc phát triển trên máy cục bộ của TINA trong ngày.<br>- (1 giờ) Làm quen Amazon OpenSearch Service và khái niệm tìm kiếm, chỉ mục.<br>- (1 giờ) Ôn quy trình agentic, bao gồm quyết định của mô hình và lời gọi công cụ. | 2026-11-13 | 2026-11-13 | [Tài liệu OpenSearch Service](https://docs.aws.amazon.com/opensearch-service/latest/developerguide/)<br>[Tổng quan Agentic AI](https://aws.amazon.com/what-is/agentic-ai/) |
 
 ### Kết quả đạt được tuần 9:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Kết quả dự kiến: mô tả luồng cơ bản từ lưu trữ dữ liệu đến catalog, truy vấn và trực quan hóa.
+* Cần bổ sung chi tiết công việc TINA cục bộ.

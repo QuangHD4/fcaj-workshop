@@ -1,31 +1,38 @@
 ---
 title: "Workshop"
-date: 2024-01-01
+date: 2026-11-25
 weight: 5
 chapter: false
 pre: " <b> 5. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
 
-# Secure Hybrid Access to S3 using VPC Endpoints
+# TINA – Self-Hosted Meeting & AI Agent System on AWS
 
-#### Overview
+This workshop guides you through using **your own AWS account** to build a test deployment of TINA: CloudFront → internal ALB → ECS Fargate, backed by PostgreSQL on RDS, Valkey on ElastiCache, S3, and ECR. You create fresh resources and sign in at the URL provisioned by your account.
 
-**AWS PrivateLink** provides private connectivity to AWS services from VPCs and your on-premises networks, without exposing your traffic to the Public Internet.
+This walkthrough combines the **AWS Console for CloudFormation, EC2, and WAF** with the AWS CLI and CloudFormation for the remaining steps. You do not need access to the author's account or machine.
 
-In this lab, you will learn how to create, configure, and test VPC endpoints that enable your workloads to reach AWS services without traversing the Public Internet.
+> **Scope and status:** the code and templates have been cross-checked against the project's AWS branch, but the full path has not yet been re-run from scratch on a blank account. Results should be verified during your hands-on run—especially building ARM64 images, signing in, having the bot join a meeting, and transcription. This is a single-AZ data test environment, not a production configuration.
 
-You will create two types of endpoints to access Amazon S3: a Gateway VPC endpoint, and an Interface VPC endpoint. These two types of VPC endpoints offer different benefits depending on if you are accessing Amazon S3 from the cloud or your on-premises location
-+ **Gateway** - Create a gateway endpoint to send traffic to Amazon S3 or DynamoDB using private IP addresses.You route traffic from your VPC to the gateway endpoint using route tables.
-+ **Interface** - Create an interface endpoint to send traffic to endpoint services that use a Network Load Balancer to distribute traffic. Traffic destined for the endpoint service is resolved using DNS.
+The initial deployment runs **Terminal in meetings mode**, Google sign-in, the meeting bot, and optionally VieGem for non-commercial transcription testing. Full workspace/agent capabilities, voice assistant, additional models, and extra integrations are not enabled by default in this build; see the [extensions section](5.4-data-compute/5.4.3-ecs-load-balancer/5.4.3.5-extensions/).
 
-#### Content
+## Quick Single-File Deployment (Recommended)
 
-1. [Workshop overview](5.1-Workshop-overview)
-2. [Prerequiste](5.2-Prerequiste/)
-3. [Access S3 from VPC](5.3-S3-vpc/)
-4. [Access S3 from On-premises](5.4-S3-onprem/)
-5. [VPC Endpoint Policies (Bonus)](5.5-Policy/)
-6. [Clean up](5.6-Cleanup/)
+See [single CloudFormation deployment](5.4-full-cloudformation/) to use the combined `tina-full.yml` template together with the pre-built set of 15 ARM64 images on GHCR (including **VieGem** and 3 Voice images): simply paste 5 short commands into **AWS CloudShell** (~15–20 minutes), then attach your own Google OAuth credentials to run the full web app. The multi-stack walkthrough below is for cases where you want to build and inspect each infrastructure layer individually.
+
+## Walkthrough Order
+
+1. [Overview and acceptance criteria](5.1-overview/).
+2. [Account, quotas, and source code preparation](5.2-prerequisites/).
+3. [VPC and network foundation](5.3-networking/).
+4. [Build images, create data stores, deploy the website, and test](5.4-data-compute/).
+5. [Monitoring and costs](5.5-security-monitoring-costs/).
+6. [Cleanup and evidence](5.6-cleanup-evidence/).
+
+You will need time to build images and wait for RDS, ElastiCache, and CloudFront to provision; there is no measured total duration yet for a complete end-to-end run. AWS resources, models, and data transfer may incur charges as soon as resources are created.
+
+## Guide Screenshots
+
+After each step that shows a **Screenshot needed** box, take a real screenshot and save the PNG to `static/images/5-Workshop/tina/` using the exact filename shown in the box. When the site is rebuilt, the image will appear **directly beneath the corresponding step**. The [screenshot checklist](/images/5-Workshop/tina/README.md) is for tracking; images are not grouped at the bottom of the page.
+
+Do not include passwords, client secrets, tokens, personal information, or real meeting content in screenshots. Mask your account ID, email address, and private domains before sharing.

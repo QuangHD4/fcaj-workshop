@@ -5,55 +5,22 @@ weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 1:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Tìm hiểu nội quy FCAJ và chuẩn bị tài khoản AWS.
+* Làm quen các nhóm dịch vụ cloud-native, hạ tầng toàn cầu, Console và Linux/WSL.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| Thứ 2 | - Đọc nội quy FCAJ, ghi chú lịch trình, quy định chuyên cần và yêu cầu báo cáo.<br>- Khám phá Cloud Journey và xem hai video hướng dẫn bắt đầu. | 2026-09-14 | 2026-09-14 | [Nội quy chương trình](https://hcm-rules.awsfcaj.com/)<br>[Cloud Journey](https://cloudjourney.awsfcaj.com/)<br>[Video bắt đầu 1](https://www.youtube.com/watch?v=LTH9m4HkeYY)<br>[Video bắt đầu 2](https://www.youtube.com/watch?v=OGYEXGy8ca4) |
+| Thứ 3 | - Chuẩn bị thẻ thanh toán phù hợp và thiết lập tài khoản AWS; tìm hiểu xác minh tài khoản và bảo mật đăng nhập. | 2026-09-15 | 2026-09-15 | [Lab tạo tài khoản AWS](https://000001.awsfcaj.com/) |
+| Thứ 4 | - Tìm hiểu nền tảng điện toán đám mây và mô hình trách nhiệm chung.<br>- Liên hệ các nhóm dịch vụ điện toán, lưu trữ, cơ sở dữ liệu và mạng với một ứng dụng cloud-native. | 2026-09-16 | 2026-09-16 | [Cloud Journey](https://cloudjourney.awsfcaj.com/) |
+| Thứ 5 | - Tìm hiểu mối liên hệ giữa Region, Availability Zone và edge location.<br>- Phác thảo kiến trúc cloud-native có khả năng mở rộng và xác định các yếu tố về tính sẵn sàng. | 2026-09-17 | 2026-09-17 | [Video hạ tầng toàn cầu](https://www.youtube.com/watch?v=mMGMEC66je0) |
+| Thứ 6 | - Làm quen AWS Management Console, chọn Region và tìm các dịch vụ cơ bản.<br>- Thiết lập hoặc ôn lại Linux trên WSL và thực hành sử dụng shell. | 2026-09-18 | 2026-09-18 | [Tài liệu WSL](https://learn.microsoft.com/en-us/windows/wsl/install) |
 
 ### Kết quả đạt được tuần 1:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Kết quả dự kiến: có nền tảng để sử dụng AWS và liên hệ các dịch vụ với kiến trúc cloud-native cơ bản.

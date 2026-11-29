@@ -5,53 +5,23 @@ weight: 2
 chapter: false
 pre: " <b> 1.10. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 10 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Continue local TINA development and learning in equal portions.
+* Review agentic applications, career skills and the Stride, DevAx and BookStore examples.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| Monday | - 📝 **TODO**: Add the TINA local development work for this date.<br>- (1 h) Review an OpenSearch indexing and search example.<br>- (1 h) Review how to evaluate agent outputs and involve a human when needed. | 2026-11-16 | 2026-11-16 | [OpenSearch Service documentation](https://docs.aws.amazon.com/opensearch-service/latest/developerguide/)<br>[Agentic AI overview](https://aws.amazon.com/what-is/agentic-ai/) |
+| Tuesday | - 📝 **TODO**: Add the TINA local development work for this date.<br>- (1 h) Read the Stride Legend Library case study: problem, users and AI application.<br>- (1 h) Watch the supplied video on students and junior developers in the AI era. | 2026-11-17 | 2026-11-17 | [Stride's Legend Library case study](https://aws.amazon.com/solutions/case-studies/stride-learning-case-study/)<br>[Students and juniors in the AI era](https://www.youtube.com/watch?v=g5w-N2By62A) |
+| Wednesday | - 📝 **TODO**: Add the TINA local development work for this date.<br>- (1 h) Continue the Stride case study, focusing on Bedrock, generated content and safeguards.<br>- (1 h) Reflect on the video and identify skills to practice as a student or junior. | 2026-11-18 | 2026-11-18 | [Stride's Legend Library case study](https://aws.amazon.com/solutions/case-studies/stride-learning-case-study/)<br>[Students and juniors in the AI era](https://www.youtube.com/watch?v=g5w-N2By62A) |
+| Thursday | - 📝 **TODO**: Add the TINA local development work for this date.<br>- (1 h) Study the DevAx TravelBuddy monolith and its initial migration approach.<br>- (1 h) Study the BookStore example's Lambda, S3 and DynamoDB data flow. | 2026-11-19 | 2026-11-19 | [DevAx: migrating the monolith](https://000050.awsfcaj.com/)<br>[BookStore: Lambda, S3 and DynamoDB](https://000078.awsfcaj.com/) |
+| Friday | - 📝 **TODO**: Add the TINA local development work for this date.<br>- (1 h) Continue DevAx by reviewing its automated release and modernization steps.<br>- (1 h) Continue BookStore by reviewing the frontend and API Gateway flow. | 2026-11-20 | 2026-11-20 | [DevAx: automated release](https://000051.awsfcaj.com/)<br>[BookStore: frontend and API Gateway](https://000079.awsfcaj.com/) |
 
 ### Week 10 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Expected: compare how the examples apply AWS services to different application needs.
+* Local TINA details remain to be supplied.

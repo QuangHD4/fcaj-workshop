@@ -5,53 +5,22 @@ weight: 1
 chapter: false
 pre: " <b> 1.7. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 7 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Study CloudWatch and CloudTrail, WAF and ElastiCache.
+* Introduce Well-Architected, availability and Kiro.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| Monday | - Introduce CloudWatch metrics, logs and alarms.<br>- Introduce CloudTrail and the purpose of recording AWS API activity. | 2026-10-26 | 2026-10-26 | [CloudWatch lab](https://000008.awsfcaj.com/)<br>[CloudTrail documentation](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html) |
+| Tuesday | - Review selected CloudWatch lab steps for monitoring and alarms.<br>- Examine example CloudTrail events and distinguish audit records from operational metrics. | 2026-10-27 | 2026-10-27 | [CloudWatch lab](https://000008.awsfcaj.com/)<br>[CloudTrail documentation](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html) |
+| Wednesday | - Learn AWS WAF concepts, web ACLs and common request-filtering rules.<br>- Introduce caching and Amazon ElastiCache use cases. | 2026-10-28 | 2026-10-28 | [AWS WAF lab](https://000026.awsfcaj.com/)<br>[ElastiCache lab](https://000061.awsfcaj.com/) |
+| Thursday | - Review selected WAF lab steps and how a web ACL evaluates requests.<br>- Review selected ElastiCache lab sections and cache access patterns. | 2026-10-29 | 2026-10-29 | [AWS WAF lab](https://000026.awsfcaj.com/)<br>[ElastiCache lab](https://000061.awsfcaj.com/) |
+| Friday | - Review Well-Architected principles, Multi-AZ availability and fault tolerance.<br>- Introduce Kiro and examine a simple assisted-development workflow. | 2026-10-30 | 2026-10-30 | [Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html)<br>[Kiro documentation](https://kiro.dev/docs/) |
 
 ### Week 7 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Expected: distinguish monitoring from audit logging and identify basic security, caching and resilience patterns.

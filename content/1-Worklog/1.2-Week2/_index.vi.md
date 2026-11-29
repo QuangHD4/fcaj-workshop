@@ -5,55 +5,22 @@ weight: 1
 chapter: false
 pre: " <b> 1.2. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 2:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Tìm hiểu quản lý truy cập và chi phí AWS, đồng thời tiếp tục thực hành Linux.
+* Bắt đầu kiến thức cơ bản về S3, SageMaker và Bedrock.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| Thứ 2 | - Ôn cách sử dụng Console và so sánh truy cập cơ bản qua AWS CLI và SDK.<br>- Tìm hiểu danh tính, chính sách, vai trò IAM và nguyên tắc cấp quyền tối thiểu. | 2026-09-21 | 2026-09-21 | [Lab AWS CLI](https://000011.awsfcaj.com/)<br>[Lab IAM](https://000002.awsfcaj.com/) |
+| Thứ 3 | - Thực hành các bước phù hợp trong lab IAM về chính sách và vai trò.<br>- Tìm hiểu theo dõi chi phí AWS và cách dùng ngân sách, cảnh báo để quản lý chi phí. | 2026-09-22 | 2026-09-22 | [Lab IAM](https://000002.awsfcaj.com/)<br>[Lab AWS Budgets](https://000007.awsfcaj.com/) |
+| Thứ 4 | - Xem lab AWS Budgets và thực hành thiết lập ngân sách, cảnh báo.<br>- Thực hành điều hướng shell Linux, thao tác tệp, thư mục và quyền cơ bản trong WSL. | 2026-09-23 | 2026-09-23 | [Lab AWS Budgets](https://000007.awsfcaj.com/)<br>[Tài liệu WSL](https://learn.microsoft.com/en-us/windows/wsl/install) |
+| Thứ 5 | - Tìm hiểu bucket, object và các khái niệm lưu trữ đối tượng của S3.<br>- Làm quen SageMaker và các giai đoạn trong quy trình machine learning. | 2026-09-24 | 2026-09-24 | [Lab S3 bucket (workshop CloudFront)](https://000094.awsfcaj.com/)<br>[Hướng dẫn bắt đầu SageMaker](https://aws.amazon.com/sagemaker/ai/getting-started/) |
+| Thứ 6 | - Bắt đầu các bước lab S3 về tạo bucket và quản lý object.<br>- Làm quen Amazon Bedrock, mô hình nền tảng và các ứng dụng AI tạo sinh. | 2026-09-25 | 2026-09-25 | [Lab S3 bucket (workshop CloudFront)](https://000094.awsfcaj.com/)<br>[Tổng quan Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html) |
 
 ### Kết quả đạt được tuần 2:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Kết quả dự kiến: nhận diện các cơ chế IAM, ngân sách cơ bản và mô tả ứng dụng ban đầu của lưu trữ, AI.
