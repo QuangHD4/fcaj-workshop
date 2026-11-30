@@ -67,4 +67,6 @@ During real deployments and validation across independent AWS accounts, the team
 
 ## 5. Evidence for evaluation
 
+**Product demo video:** [https://youtu.be/XZQa58sDe_c](https://youtu.be/XZQa58sDe_c)
+
 Record the date, commit `ccfc3a5f5a824b49a77edeb4c6b2e1868cb812ef`, the status of each step, any errors encountered, and how they were resolved. Screenshots must be genuine captures placed at their corresponding steps; do not include secrets, real transcripts, or personal information in public documentation.

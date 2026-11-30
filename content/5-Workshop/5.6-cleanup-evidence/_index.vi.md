@@ -67,4 +67,6 @@ Trong quá trình triển khai và kiểm thử thực tế trên nhiều tài k
 
 ## 5. Bằng chứng để đánh giá
 
+**Video Demo sản phẩm:** [https://youtu.be/XZQa58sDe_c](https://youtu.be/XZQa58sDe_c)
+
 Ghi ngày, commit `ccfc3a5f5a824b49a77edeb4c6b2e1868cb812ef`, trạng thái từng bước, lỗi và cách khắc phục. Ảnh phải là ảnh thật, đặt tại từng bước của trang; không đưa secret, transcript thật hoặc thông tin cá nhân vào tài liệu công khai.

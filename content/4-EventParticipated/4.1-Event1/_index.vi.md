@@ -72,12 +72,12 @@ Buổi kickoff là dịp hữu ích để tôi làm quen với những con ngư�
 
 ### Một số hình ảnh sự kiện
 
-![Nhóm KimThiem tại FCAJ Kickoff](/images/4-Event/1-fcaj-kickoff.jpg)
-
-*Nhóm KimThiem tại FCAJ Kickoff. Mình là người thứ 4 từ trái qua 👍*
-
-![Chụp hình với anh Hưng.](/images/4-Event/1-fcaj-kickoff-2.jpg)
+![Chụp hình với anh Hưng.](/images/4-Event/1-fcaj-kickoff.jpg)
 
 *Chụp hình với anh Hưng :D*
+
+![Nhóm KimThiem tại FCAJ Kickoff](/images/4-Event/1-fcaj-kickoff-2.jpg)
+
+*Nhóm KimThiem tại FCAJ Kickoff. Mình là người thứ 4 từ trái qua 👍*
 
 > FCAJ Kickoff giúp tôi xác định rõ hơn lý do theo đuổi việc học Cloud và AI qua thực hành, đồng thời cho thấy một ý tưởng ứng dụng AI agent có thể bắt đầu từ vấn đề thường gặp của một nhóm.
