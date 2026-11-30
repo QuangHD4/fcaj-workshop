@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-Nhật ký này là bản dự thảo cho chương trình 12 tuần, bắt đầu từ ngày 2026-09-14 và được điền đến hết ngày 2026-11-27. Nội dung được sắp xếp từ thứ Hai đến thứ Sáu.
+Nhật ký này là bản dự thảo cho chương trình 12 tuần, bắt đầu từ ngày 2026-09-14 và được điền đến hết ngày 2026-11-30. Nội dung được sắp xếp từ thứ Hai đến thứ Sáu.
 
 
 **Tuần 1:** [Định hướng, thiết lập tài khoản và nền tảng đám mây](1.1-week1/)

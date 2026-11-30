@@ -10,7 +10,7 @@ Trong thời gian thực tập, em tham gia năm sự kiện về Cloud, AI và 
 
 ### [Event 1: FCAJ Kickoff](4.1-event1/)
 
-- **Thời gian:** 9:00–11:45, ngày 27/09/2026.
+- **Thời gian:** 9:00–11:45, ngày 26/09/2026.
 - **Địa điểm:** Văn phòng AWS Việt Nam, tầng 26, tòa nhà Bitexco Financial Tower, số 2 Hải Triều, Thành phố Hồ Chí Minh.
 - **Vai trò:** Người tham dự.
 - **Hoạt động và kết quả:** Phần mở đầu trao đổi về thị trường công nghệ và mục tiêu học tập. Phần chia sẻ dự án plugin AI agent hỗ trợ báo lỗi cho thấy một ý tưởng AI có thể giải quyết vấn đề phối hợp giữa các múi giờ.

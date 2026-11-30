@@ -1,6 +1,6 @@
 ---
 title: "Event 1"
-date: 2026-09-27
+date: 2026-09-26
 weight: 1
 chapter: false
 pre: " <b> 4.1. </b> "
@@ -8,7 +8,7 @@ pre: " <b> 4.1. </b> "
 
 # Bài thu hoạch: "FCAJ Kickoff"
 
-Tôi tham dự FCAJ Kickoff từ **9:00 đến 11:45 ngày 27/09/2026** tại văn phòng AWS Việt Nam, tầng 26, tòa nhà Bitexco Financial Tower, số 2 Hải Triều, Thành phố Hồ Chí Minh.
+Tôi tham dự FCAJ Kickoff từ **9:00 đến 11:45 ngày 26/09/2026** tại văn phòng AWS Việt Nam, tầng 26, tòa nhà Bitexco Financial Tower, số 2 Hải Triều, Thành phố Hồ Chí Minh.
 
 ### Mục tiêu sự kiện
 

@@ -14,7 +14,7 @@ pre: " <b> 1.12. </b> "
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| Monday |  |  |  |  |
+| Monday | - Complete editing the demo video.<br>- Finish the workshop submissions. | 2026-11-30 |  |  |
 | Tuesday |  |  |  |  |
 | Wednesday |  |  |  |  |
 | Thursday |  |  |  |  |

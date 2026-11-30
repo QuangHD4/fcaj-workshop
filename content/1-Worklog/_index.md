@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-This worklog is a draft for a 12-week program, starting on 2026-09-14 and filled through 2026-11-27. Entries run from Monday to Friday.
+This worklog is a draft for a 12-week program, starting on 2026-09-14 and filled through 2026-11-30. Entries run from Monday to Friday.
 
 **Week 1:** [Orientation, account setup and cloud foundations](1.1-week1/)
 

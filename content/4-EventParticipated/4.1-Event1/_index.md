@@ -1,6 +1,6 @@
 ---
 title: "Event 1"
-date: 2026-09-27
+date: 2026-09-26
 weight: 1
 chapter: false
 pre: " <b> 4.1. </b> "
@@ -8,7 +8,7 @@ pre: " <b> 4.1. </b> "
 
 # Summary Report: "FCAJ Kickoff"
 
-I attended the FCAJ Kickoff on **September 27, 2026, from 9:00 AM to 11:45 AM**, at the AWS Vietnam office on the 26th floor of Bitexco Financial Tower, 2 Hai Trieu Street, Ho Chi Minh City.
+I attended the FCAJ Kickoff on **September 26, 2026, from 9:00 AM to 11:45 AM**, at the AWS Vietnam office on the 26th floor of Bitexco Financial Tower, 2 Hai Trieu Street, Ho Chi Minh City.
 
 ### Event Objectives
 

@@ -10,7 +10,7 @@ During my internship, I attended five events about Cloud, AI and the AWS communi
 
 ### [Event 1: FCAJ Kickoff](4.1-event1/)
 
-- **Date and time:** 9:00–11:45 AM, September 27, 2026.
+- **Date and time:** 9:00–11:45 AM, September 26, 2026.
 - **Location:** AWS Vietnam office, 26th floor, Bitexco Financial Tower, 2 Hai Trieu Street, Ho Chi Minh City.
 - **Role:** Attendee.
 - **Activities and outcomes:** The opening discussion explored the technology job market and learning goals. A project sharing on an agentic bug-reporting plugin showed how an AI idea can address collaboration across time zones.
