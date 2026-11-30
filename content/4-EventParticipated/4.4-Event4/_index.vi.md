@@ -21,9 +21,9 @@ pre: " <b> 4.4. </b> "
 
 ### Diễn giả
 
-- **Khang Duong** – Thành viên FCAJ.
-- **Khuong Huynh** – FCAJ; diễn giả phiên giới thiệu nâng cao về Bedrock AgentCore.
-- **Bao Nguyen** – FCAJ; diễn giả phần demo ứng dụng chatbot.
+- **Khang Duong** – Thành viên FCAJ
+- **Khuong Huynh** – FCAJ
+- **Bao Nguyen** – FCAJ
 
 ### Nội dung nổi bật
 
@@ -46,7 +46,7 @@ Bài trình bày minh họa cơ chế phân quyền của AgentCore Identity và
 
 #### Demo: Chatbot phù hợp cho sinh viên tìm hiểu
 
-Bao Nguyen trình bày một chatbot đơn giản, dùng các thành phần AgentCore làm khung tham chiếu cho những khả năng cần có của ứng dụng agent. Ví dụ đề cập những tài nguyên sinh viên có thể tiếp cận và các lựa chọn free tier cùng các công cụ sau:
+Khuong Huynh trình bày một chatbot đơn giản, dùng các thành phần AgentCore làm khung tham chiếu cho những khả năng cần có của ứng dụng agent. Ví dụ đề cập những tài nguyên sinh viên có thể tiếp cận và các lựa chọn free tier cùng các công cụ sau:
 
 - **Strands Agents** để xây dựng agent và kết nối hành vi của agent với công cụ.
 - **Tavily** cung cấp khả năng tìm kiếm trên web.
@@ -92,9 +92,9 @@ Cloud Mastery kết nối các ví dụ AI thực tế với câu hỏi của si
 
 ### Một số hình ảnh sự kiện
 
-![Những người tham gia Cloud Mastery ngày 14/11](/images/4-Event/4-meetup-14-11-1.jpg)
+![Nhóm KimThiem tham gia Cloud Mastery ngày 14/11](/images/4-Event/4-meetup-14-11-1.jpg)
 
-*Những người tham gia Cloud Mastery ngày 14/11.*
+*Nhóm KimThiem tham gia Cloud Mastery ngày 14/11. (Mình ở thứ 3 từ bên trái)*
 
 ![Phần trình bày về phân quyền trong AgentCore Gateway](/images/4-Event/4-meetup-14-11-2.jpg)
 

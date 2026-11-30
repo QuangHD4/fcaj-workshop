@@ -32,7 +32,6 @@ On **October 24, 2026, from 9:00 AM to 12:00 PM**, I attended the First Cloud AI
 Kiet Tran described a contact-center architecture and demonstrated an AI-led initial Cloud Engineer interview over a Vietnamese phone call. The example connected the phone and media systems to speech recognition, an LLM and text-to-speech.
 
 - A natural conversation depends on the entire pipeline, including detecting when the caller has finished speaking and allowing interruptions.
-- A presentation slide illustrated an end-of-turn wait of approximately **0.3–1.8 seconds**; this was one part of the interaction, not a measurement of the entire response.
 - The architecture also illustrated the role of AWS services in application hosting, data storage, monitoring and access to models.
 
 #### Sharing resources with AWS Resource Access Manager
@@ -90,20 +89,20 @@ The AgentCore and Kiro Crew talks were particularly useful for understanding wha
 
 ### Some Event Photos
 
-![Participants at the October 24 FCAJ Meet Up](/images/4-Event/3-meetup-24-10-1.jpg)
+![KimThiem team at the October 24 FCAJ Meet Up](/images/4-Event/3-meetup-24-10-1.jpg)
 
-*Participants at the October 24 FCAJ Meet Up.*
+*KimThiem team at the October 24 FCAJ Meet Up. (I'm the second one with the yellow hoodie from the right)*
 
 ![AgentCore Memory branching presentation](/images/4-Event/3-meetup-24-10-2.jpg)
 
-*The AgentCore Memory branching example.*
+*Session slide - The AgentCore Memory branching example.*
 
 ![Revve Voice AI architecture on AWS](/images/4-Event/3-meetup-24-10-3.jpg)
 
-*Revve's Voice AI architecture on AWS.*
+*Session slide - Revve's Voice AI architecture on AWS.*
 
 ![Presentation slide showing the stages of a voice call](/images/4-Event/3-meetup-24-10-4.jpg)
 
-*The stages of a Voice AI call, from speech input to the spoken response.*
+*Session slide - The stages of a Voice AI call, from speech input to the spoken response.*
 
 > This meet up helped me connect individual AWS and AI concepts to the practical work of building, securing and operating a complete system.

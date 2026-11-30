@@ -1,6 +1,6 @@
 ---
 title: "Worklog Tuần 4"
-date: 2024-01-01
+date: 2026-10-05
 weight: 1
 chapter: false
 pre: " <b> 1.4. </b> "
@@ -23,4 +23,6 @@ pre: " <b> 1.4. </b> "
 
 ### Kết quả đạt được tuần 4:
 
-* Kết quả dự kiến: giải thích các lựa chọn cơ bản về mở rộng, VPC, cơ sở dữ liệu quan hệ và vai trò của Docker.
+* Thực hành EBS, snapshot và ôn lưu trữ dài hạn S3 cùng các khái niệm tiến trình, mạng và SSH trên Linux.
+* Giải thích EC2 Auto Scaling và các thành phần VPC như subnet, route table và security group.
+* Làm quen cơ sở dữ liệu quản lý RDS và quy trình chạy Docker container cục bộ.

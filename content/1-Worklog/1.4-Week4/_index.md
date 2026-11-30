@@ -1,6 +1,6 @@
 ---
 title: "Week 4 Worklog"
-date: 2024-01-01
+date: 2026-10-05
 weight: 1
 chapter: false
 pre: " <b> 1.4. </b> "
@@ -23,4 +23,5 @@ pre: " <b> 1.4. </b> "
 
 ### Week 4 Achievements:
 
-* Expected: explain basic scaling, VPC and relational database choices, and Docker's purpose.
+* Practice storage and Linux fundamentals and explain EC2 Auto Scaling policies.
+* Describe VPC networking, routes and security groups, and introduce RDS and Docker workflows.

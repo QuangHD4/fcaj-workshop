@@ -72,8 +72,8 @@ Các bài trình bày, câu hỏi và minigame mang đến nhiều cách tiếp 
 
 ### Một số hình ảnh sự kiện
 
-![Những người tham gia AWS Student Community Day Vietnam 2026](/images/4-Event/5-student-community-day.jpg)
+![Nhóm KimThiem tại AWS Student Community Day Vietnam 2026](/images/4-Event/5-student-community-day.jpg)
 
-*Những người tham gia AWS Student Community Day Vietnam 2026.*
+*Nhóm KimThiem tại AWS Student Community Day Vietnam 2026.*
 
 > AWS Student Community Day Vietnam 2026 giúp tôi trân trọng hơn việc học qua thực hành và những người cùng xây dựng một cộng đồng công nghệ sinh viên.

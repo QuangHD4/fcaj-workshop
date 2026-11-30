@@ -67,8 +67,8 @@ The presentations, questions and minigames offered different ways to engage with
 
 ### Some Event Photos
 
-![Participants at AWS Student Community Day Vietnam 2026](/images/4-Event/5-student-community-day.jpg)
+![KimThiem Team at AWS Student Community Day Vietnam 2026](/images/4-Event/5-student-community-day.jpg)
 
-*Participants at AWS Student Community Day Vietnam 2026.*
+*KimThiem team at AWS Student Community Day Vietnam 2026. (I'm the second one from the right)*
 
 > AWS Student Community Day Vietnam 2026 strengthened my appreciation for hands-on learning and for the people who make a student technology community possible.

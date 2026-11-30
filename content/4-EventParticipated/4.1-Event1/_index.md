@@ -72,12 +72,12 @@ The kickoff was a useful introduction to the people and ideas behind FCAJ. Liste
 
 ### Some Event Photos
 
-![Participants together at the FCAJ Kickoff](/images/4-Event/1-fcaj-kickoff.jpg)
+![KimThiem at the FCAJ Kickoff](/images/4-Event/1-fcaj-kickoff.jpg)
 
-*Participants together at the FCAJ Kickoff.*
+*KimThiem team together at the FCAJ Kickoff. I'm the fourth one from the left.*
 
-![A moment with fellow participants at the FCAJ Kickoff](/images/4-Event/1-fcaj-kickoff-2.jpg)
+![A moment with Mr.Hưng and fellow participants at the FCAJ Kickoff](/images/4-Event/1-fcaj-kickoff-2.jpg)
 
-*A moment with fellow participants at the FCAJ Kickoff.*
+*A moment with Mr.Hưng and fellow participants at the FCAJ Kickoff.*
 
 > The FCAJ Kickoff gave me a clearer reason to pursue practical Cloud and AI learning and showed me how an agentic idea can begin with an everyday problem faced by a team.

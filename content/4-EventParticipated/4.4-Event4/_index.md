@@ -21,9 +21,9 @@ pre: " <b> 4.4. </b> "
 
 ### Speakers
 
-- **Khang Duong** – FCAJ member.
-- **Khuong Huynh** – FCAJ; speaker for the advanced Bedrock AgentCore introduction.
-- **Bao Nguyen** – FCAJ; speaker for the chatbot application demo.
+- **Khang Duong** – FCAJ member
+- **Khuong Huynh** – FCAJ
+- **Bao Nguyen** – FCAJ
 
 ### Key Highlights
 
@@ -46,7 +46,7 @@ The presentation illustrated AgentCore Identity and Gateway authorization, as we
 
 #### Demo: a student-accessible chatbot
 
-Bao Nguyen presented a simple chatbot using the AgentCore components as a guide to the capabilities an agent application needs. The example discussed student-accessible resources and free-tier options alongside these tools:
+Khuong Huynh presented a simple chatbot using the AgentCore components as a guide to the capabilities an agent application needs. The example discussed student-accessible resources and free-tier options alongside these tools:
 
 - **Strands Agents** to build the agent and connect its behavior with tools.
 - **Tavily** as a source of web search capability.
@@ -92,9 +92,9 @@ Cloud Mastery connected practical AI examples with the questions students have a
 
 ### Some Event Photos
 
-![Participants at Cloud Mastery on November 14](/images/4-Event/4-meetup-14-11-1.jpg)
+![KimThiem team at Cloud Mastery on November 14](/images/4-Event/4-meetup-14-11-1.jpg)
 
-*Participants at Cloud Mastery on November 14.*
+*KimThiem team at Cloud Mastery on November 14. (I'm the 3rd from the left)*
 
 ![AgentCore Gateway authorization presentation](/images/4-Event/4-meetup-14-11-2.jpg)
 

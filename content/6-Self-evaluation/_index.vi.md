@@ -1,18 +1,18 @@
 ---
 title: "Tự đánh giá"
-date: 2024-01-01
+date: 2026-11-30
 weight: 6
 chapter: false
 pre: " <b> 6. </b> "
 ---
 
-Trong thời gian thực tập tại **Amazon Web Services Viet Nam Company Limited** từ **14 tháng 9 năm 2026** đến **30 tháng 11 năm 2026**, công việc chính của mình là triển khai một quy trình hỗ trợ chủ động cho TINA, dự án trợ lý cuộc họp chủ động của nhóm. Qua công việc này, mình học thêm về AWS và điện toán đám mây, cũng như AWS Well-Architected Framework, đặc biệt là Machine Learning Lens mà mình có thể áp dụng vào lĩnh vực của mình. Mình cũng có cơ hội phát triển một ứng dụng sử dụng AI agent và học hỏi từ cách tiếp cận của những người khác.
+Trong thời gian thực tập tại **Amazon Web Services Viet Nam Company Limited** từ **14 tháng 9 năm 2026** đến **30 tháng 11 năm 2026**, công việc chính của em là triển khai một quy trình hỗ trợ chủ động cho TINA, dự án trợ lý cuộc họp chủ động của nhóm. Qua công việc này, em học thêm về AWS và điện toán đám mây, cũng như AWS Well-Architected Framework, đặc biệt là Machine Learning Lens mà em có thể áp dụng vào lĩnh vực của em. em cũng có cơ hội phát triển một ứng dụng sử dụng AI agent và học hỏi từ cách tiếp cận của những người khác.
 
-Mình nghĩ kỹ năng giao tiếp và phân tích của mình đã được cải thiện trong quá trình thực tập. Một thử thách là phát triển ứng dụng với các coding agent khi mình vẫn chưa có đủ kinh nghiệm để sử dụng chúng hiệu quả như mong muốn. Đây là điều mình cần tiếp tục rèn luyện cùng với việc phát triển kỹ năng chuyên môn của mình.
+em nghĩ kỹ năng giao tiếp và phân tích của em đã được cải thiện trong quá trình thực tập. Một thử thách là phát triển ứng dụng với các coding agent khi em vẫn chưa có đủ kinh nghiệm để sử dụng chúng hiệu quả như mong muốn. Đây là điều em cần tiếp tục rèn luyện cùng với việc phát triển kỹ năng chuyên môn của em.
 
-Trong nhóm, mình học được cách chủ động hơn bằng cách nêu ra vấn đề sớm thay vì chờ đợi. Mình cũng nhận ra tầm quan trọng của việc trao đổi để đi đến thống nhất, giúp mọi người biết nhau đang làm gì và tránh chồng chéo công việc. Đồng thời, mình cần chủ động hơn khi trao đổi với những người ngoài nhóm, vì mình chưa có nhiều cơ hội trao đổi với các mentor trong chương trình.
+Trong nhóm, em học được cách chủ động hơn bằng cách nêu ra vấn đề sớm thay vì chờ đợi. em cũng nhận ra tầm quan trọng của việc trao đổi để đi đến thống nhất, giúp mọi người biết nhau đang làm gì và tránh chồng chéo công việc. Đồng thời, em cần chủ động hơn khi trao đổi với những người ngoài nhóm, vì em chưa có nhiều cơ hội trao đổi với các mentor trong chương trình.
 
-Bảng dưới đây thể hiện đánh giá của mình về những kỹ năng và thói quen làm việc trong quá trình thực tập.
+Bảng dưới đây thể hiện đánh giá của em về những kỹ năng và thói quen làm việc trong quá trình thực tập.
 
 
 | STT | Tiêu chí                            | Mô tả                                                                                            | Tốt | Khá | Trung bình |

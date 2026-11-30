@@ -1,6 +1,6 @@
 ---
 title: "Worklog Tuần 2"
-date: 2024-01-01
+date: 2026-09-21
 weight: 1
 chapter: false
 pre: " <b> 1.2. </b> "
@@ -23,4 +23,6 @@ pre: " <b> 1.2. </b> "
 
 ### Kết quả đạt được tuần 2:
 
-* Kết quả dự kiến: nhận diện các cơ chế IAM, ngân sách cơ bản và mô tả ứng dụng ban đầu của lưu trữ, AI.
+* Giải thích danh tính, chính sách, vai trò IAM và thực hành quản lý quyền theo nguyên tắc tối thiểu.
+* Làm quen theo dõi chi phí, thiết lập ngân sách và cảnh báo AWS; thực hành thao tác tệp và quyền trong Linux.
+* Mô tả bucket, object S3 và ứng dụng cơ bản của SageMaker, Bedrock.

@@ -101,14 +101,14 @@ The watch party gave me a broad view of how organizations are applying Cloud and
 
 ![AWS Cloud and AI Day signage](/images/4-Event/2-cloud-ai-day.jpg)
 
-*AWS Cloud and AI Day signage at the watch party.*
+*It's me at AWS Cloud and AI Day watch party.*
 
 ![The watch party's AWS Cloud and AI Day agenda](/images/4-Event/2-cloud-ai-day-2.jpg)
 
 *The AWS Cloud and AI Day watch party agenda.*
 
-![Participants at the AWS Cloud and AI Day watch party](/images/4-Event/2-cloud-ai-day-3.jpg)
+![KimThiem team at the AWS Cloud and AI Day watch party](/images/4-Event/2-cloud-ai-day-3.jpg)
 
-*Participants at the AWS Cloud and AI Day watch party.*
+*KimThiem team at the AWS Cloud and AI Day watch party. (I'm the second one from the right)*
 
 > The event helped me see AI-assisted development as a complete engineering practice: one that connects people, context, testing, security and operations.

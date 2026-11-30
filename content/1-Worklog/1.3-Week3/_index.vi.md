@@ -1,6 +1,6 @@
 ---
 title: "Worklog Tuần 3"
-date: 2024-01-01
+date: 2026-09-28
 weight: 1
 chapter: false
 pre: " <b> 1.3. </b> "
@@ -23,4 +23,6 @@ pre: " <b> 1.3. </b> "
 
 ### Kết quả đạt được tuần 3:
 
-* Kết quả dự kiến: liên hệ S3, EC2 với EBS, Glacier và phác thảo ứng dụng agentic cơ bản.
+* Thực hành truy cập object S3, tạo và kết nối EC2; so sánh EBS, snapshot và S3 Glacier.
+* Tìm hiểu ứng dụng agentic, mô hình và prompt trên Bedrock, cùng quy trình dữ liệu machine learning với SageMaker.
+* Tham dự AWS Cloud & AI Day và ôn quyền truy cập Linux, AWS CLI.

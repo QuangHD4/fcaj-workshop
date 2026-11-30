@@ -1,6 +1,6 @@
 ---
 title: "Worklog Tuần 1"
-date: 2024-01-01
+date: 2026-09-14
 weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
@@ -23,4 +23,6 @@ pre: " <b> 1.1. </b> "
 
 ### Kết quả đạt được tuần 1:
 
-* Kết quả dự kiến: có nền tảng để sử dụng AWS và liên hệ các dịch vụ với kiến trúc cloud-native cơ bản.
+* Nắm nội quy, lịch trình và yêu cầu báo cáo của FCAJ; chuẩn bị tài khoản AWS và bảo mật đăng nhập.
+* Giải thích nền tảng điện toán đám mây, mô hình trách nhiệm chung và mối liên hệ giữa các nhóm dịch vụ với hạ tầng toàn cầu.
+* Làm quen AWS Management Console và thực hành shell Linux trên WSL.

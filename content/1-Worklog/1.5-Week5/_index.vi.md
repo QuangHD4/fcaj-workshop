@@ -1,6 +1,6 @@
 ---
 title: "Worklog Tuần 5"
-date: 2024-01-01
+date: 2026-10-12
 weight: 1
 chapter: false
 pre: " <b> 1.5. </b> "
@@ -15,13 +15,14 @@ pre: " <b> 1.5. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| Thứ 2 | - 📝 **TODO**: Bổ sung công việc hình thành ý tưởng của TINA trong ngày.<br>- Tiếp tục Docker bằng cách tải image và chạy một container đơn giản. | 2026-10-12 | 2026-10-12 | [Lab Docker](https://000015.awsfcaj.com/) |
-| Thứ 3 | - 📝 **TODO**: Bổ sung công việc hình thành ý tưởng của TINA trong ngày.<br>- Thực hành các lệnh quản lý vòng đời container, log và volume lưu trữ. | 2026-10-13 | 2026-10-13 | [Lab Docker](https://000015.awsfcaj.com/) |
-| Thứ 4 | - 📝 **TODO**: Bổ sung công việc hình thành ý tưởng của TINA trong ngày.<br>- Tìm hiểu Dockerfile và tạo một image ví dụ đơn giản. | 2026-10-14 | 2026-10-14 | [Lab Docker](https://000015.awsfcaj.com/) |
-| Thứ 5 | - 📝 **TODO**: Bổ sung công việc hình thành ý tưởng của TINA trong ngày.<br>- Ôn cấu hình container và xử lý lỗi của một ví dụ Docker cục bộ. | 2026-10-15 | 2026-10-15 | [Lab Docker](https://000015.awsfcaj.com/) |
-| Thứ 6 | - So sánh RDS và Aurora ở mức khái niệm, bao gồm các lựa chọn về tính sẵn sàng.<br>- Làm quen DynamoDB table, khóa và cách truy cập dữ liệu NoSQL. | 2026-10-16 | 2026-10-16 | [Lab RDS](https://000005.awsfcaj.com/)<br>[Lab DynamoDB](https://000060.awsfcaj.com/) |
+| Thứ 2 | - Họp nhóm và cùng đề xuất ý tưởng cho dự án.<br>- Tiếp tục Docker bằng cách tải image và chạy một container đơn giản. | 2026-10-12 | 2026-10-12 | [Lab Docker](https://000015.awsfcaj.com/) |
+| Thứ 3 | - Tìm kiếm ý tưởng cho dự án.<br>- Thực hành các lệnh quản lý container lifecycle, log và persistent volume. | 2026-10-13 | 2026-10-13 | [Lab Docker](https://000015.awsfcaj.com/) |
+| Thứ 4 | - Họp nhóm để chọn ý tưởng phù hợp nhất.<br>- Xin phản hồi từ mentor về ý tưởng dự án.<br>- Tìm hiểu Dockerfile và build một image ví dụ đơn giản. | 2026-10-14 | 2026-10-14 | [Lab Docker](https://000015.awsfcaj.com/) |
+| Thứ 5 | - Ôn cấu hình container và xử lý lỗi của một ví dụ Docker cục bộ. | 2026-10-15 | 2026-10-15 | [Lab Docker](https://000015.awsfcaj.com/) |
+| Thứ 6 | - So sánh RDS và Aurora ở mức khái niệm, bao gồm các lựa chọn về tính sẵn sàng.<br>- Làm quen DynamoDB table, key và access pattern của NoSQL. | 2026-10-16 | 2026-10-16 | [Lab RDS](https://000005.awsfcaj.com/)<br>[Lab DynamoDB](https://000060.awsfcaj.com/) |
 
 ### Kết quả đạt được tuần 5:
 
-* Kết quả dự kiến: hiểu quy trình Docker cơ bản và khái niệm RDS, Aurora, DynamoDB.
-* Cần bổ sung chi tiết ý tưởng TINA vào các TODO theo ngày.
+* Thảo luận, lựa chọn ý tưởng dự án TINA và xin phản hồi từ mentor.
+* Thực hành Docker image, container, volume, Dockerfile và xử lý lỗi cục bộ.
+* So sánh RDS và Aurora, đồng thời nắm các khái niệm table, key và access pattern của DynamoDB.

@@ -1,6 +1,6 @@
 ---
 title: "Week 7 Worklog"
-date: 2024-01-01
+date: 2026-10-26
 weight: 1
 chapter: false
 pre: " <b> 1.7. </b> "
@@ -23,4 +23,5 @@ pre: " <b> 1.7. </b> "
 
 ### Week 7 Achievements:
 
-* Expected: distinguish monitoring from audit logging and identify basic security, caching and resilience patterns.
+* Distinguish CloudWatch monitoring from CloudTrail audit logging and describe WAF request filtering and ElastiCache use cases.
+* Explain basic Well-Architected and Multi-AZ resilience principles and explore a Kiro-assisted development workflow.

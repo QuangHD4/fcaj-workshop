@@ -1,6 +1,6 @@
 ---
 title: "Week 2 Worklog"
-date: 2024-01-01
+date: 2026-09-21
 weight: 1
 chapter: false
 pre: " <b> 1.2. </b> "
@@ -23,4 +23,5 @@ pre: " <b> 1.2. </b> "
 
 ### Week 2 Achievements:
 
-* Expected: identify basic IAM and budget controls and describe initial storage and AI use cases.
+* Use basic IAM concepts and AWS Budgets to understand access and cost controls, while practicing Linux commands and permissions.
+* Explain S3 buckets and objects and describe introductory SageMaker and Bedrock use cases.

@@ -32,7 +32,6 @@ Từ **9:00 đến 12:00 ngày 24/10/2026**, tôi tham dự First Cloud AI Journ
 Kiet Tran trình bày kiến trúc tổng đài AI và minh họa một cuộc phỏng vấn sơ bộ vị trí Cloud Engineer bằng tiếng Việt qua điện thoại. Ví dụ kết nối hệ thống điện thoại và media với nhận dạng giọng nói, LLM và chuyển văn bản thành giọng nói.
 
 - Một cuộc hội thoại tự nhiên phụ thuộc vào toàn bộ quy trình, bao gồm xác định khi người gọi nói xong và cho phép ngắt lời.
-- Một slide minh họa thời gian chờ kết thúc lượt nói khoảng **0,3–1,8 giây**; đây là một phần của tương tác, không phải thời gian phản hồi toàn bộ.
 - Kiến trúc cũng cho thấy vai trò của các dịch vụ AWS trong việc chạy ứng dụng, lưu trữ dữ liệu, giám sát và truy cập mô hình.
 
 #### Chia sẻ tài nguyên với AWS Resource Access Manager
@@ -90,9 +89,9 @@ Các phần AgentCore và Kiro Crew đặc biệt hữu ích để hiểu nhữn
 
 ### Một số hình ảnh sự kiện
 
-![Những người tham gia FCAJ Meet Up ngày 24/10](/images/4-Event/3-meetup-24-10-1.jpg)
+![Nhóm KimThiem tham gia FCAJ Meet Up ngày 24/10](/images/4-Event/3-meetup-24-10-1.jpg)
 
-*Những người tham gia FCAJ Meet Up ngày 24/10.*
+*Nhóm KimThiem tham gia FCAJ Meet Up ngày 24/10. (Quang là đứa thứ 2 từ phải qua)*
 
 ![Phần trình bày về phân nhánh AgentCore Memory](/images/4-Event/3-meetup-24-10-2.jpg)
 

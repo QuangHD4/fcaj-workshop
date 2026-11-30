@@ -8,7 +8,7 @@ pre: " <b> 4.2. </b> "
 
 # Bài thu hoạch: "AWS Cloud & AI Day 2026: HCMC Watch Party"
 
-Từ **8:30 đến 17:00 ngày 29/09/2026**, tôi tham dự buổi xem chung tại Thành phố Hồ Chí Minh của AWS Cloud and AI Day Hanoi, tại văn phòng AWS Việt Nam ở tầng 26, tòa nhà Bitexco Financial Tower, số 2 Hải Triều. Chương trình kết hợp góc nhìn của AWS với những câu chuyện từ khách hàng về Cloud, AI và vòng đời phát triển phần mềm. [Trang chính thức của sự kiện](https://aws.amazon.com/events/cloud-day-hanoi/) cung cấp chương trình và thông tin về phiên keynote.
+Từ **8:30 đến 17:00 ngày 29/09/2026**, tôi tham dự buổi watch party tại Thành phố Hồ Chí Minh của AWS Cloud and AI Day Hanoi, tại văn phòng AWS Việt Nam ở tầng 26, tòa nhà Bitexco Financial Tower, số 2 Hải Triều. Chương trình kết hợp góc nhìn của AWS với những câu chuyện từ khách hàng về Cloud, AI và vòng đời phát triển phần mềm. [Trang chính thức của sự kiện](https://aws.amazon.com/events/cloud-day-hanoi/) cung cấp chương trình và thông tin về phiên keynote.
 
 ### Mục tiêu sự kiện
 
@@ -85,7 +85,7 @@ Ví dụ từ TCBS cho thấy chỉ có công cụ AI không tự tạo ra một
 
 ### Trải nghiệm sự kiện
 
-Buổi xem chung giúp tôi có cái nhìn rộng hơn về cách các tổ chức áp dụng Cloud và AI vào công việc kỹ thuật. Những câu chuyện từ khách hàng đặc biệt hữu ích vì chúng liên hệ công cụ mới với cách làm việc của nhóm và các thách thức vận hành.
+Buổi watch party giúp tôi có cái nhìn rộng hơn về cách các tổ chức áp dụng Cloud và AI vào công việc kỹ thuật. Những câu chuyện từ khách hàng đặc biệt hữu ích vì chúng liên hệ công cụ mới với cách làm việc của nhóm và các thách thức vận hành.
 
 #### Học từ ví dụ thực tế
 
@@ -101,14 +101,14 @@ Buổi xem chung giúp tôi có cái nhìn rộng hơn về cách các tổ ch�
 
 ![Bảng giới thiệu AWS Cloud and AI Day](/images/4-Event/2-cloud-ai-day.jpg)
 
-*Bảng giới thiệu AWS Cloud and AI Day tại buổi xem chung.*
+*Quang ở AWS Cloud and AI Day watch party.*
 
-![Lịch trình AWS Cloud and AI Day tại buổi xem chung](/images/4-Event/2-cloud-ai-day-2.jpg)
+![Lịch trình AWS Cloud and AI Day tại buổi watch party](/images/4-Event/2-cloud-ai-day-2.jpg)
 
-*Lịch trình AWS Cloud and AI Day tại buổi xem chung.*
+*Lịch trình AWS Cloud and AI Day tại buổi watch party.*
 
-![Những người tham gia buổi xem chung AWS Cloud and AI Day](/images/4-Event/2-cloud-ai-day-3.jpg)
+![Nhóm KimThiem ở buổi watch party AWS Cloud and AI Day](/images/4-Event/2-cloud-ai-day-3.jpg)
 
-*Những người tham gia buổi xem chung AWS Cloud and AI Day.*
+*Nhóm KimThiem ở buổi watch party AWS Cloud and AI Day.*
 
 > Sự kiện giúp tôi nhìn việc phát triển có AI hỗ trợ như một thực hành kỹ thuật toàn diện, kết nối con người, ngữ cảnh, kiểm thử, bảo mật và vận hành.

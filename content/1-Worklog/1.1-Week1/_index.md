@@ -1,6 +1,6 @@
 ---
 title: "Week 1 Worklog"
-date: 2024-01-01
+date: 2026-09-14
 weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
@@ -23,4 +23,6 @@ pre: " <b> 1.1. </b> "
 
 ### Week 1 Achievements:
 
-* Expected: a foundation for navigating AWS and relating services to a basic cloud-native design.
+* Understand FCAJ program requirements and prepare an AWS account with sign-in security.
+* Explain cloud fundamentals, shared responsibility, AWS service groups and global infrastructure in a basic cloud-native design.
+* Navigate the AWS Management Console and practice opening a Linux shell in WSL.

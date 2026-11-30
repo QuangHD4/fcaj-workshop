@@ -1,6 +1,6 @@
 ---
 title: "Week 3 Worklog"
-date: 2024-01-01
+date: 2026-09-28
 weight: 1
 chapter: false
 pre: " <b> 1.3. </b> "
@@ -23,4 +23,6 @@ pre: " <b> 1.3. </b> "
 
 ### Week 3 Achievements:
 
-* Expected: relate S3 and EC2 to EBS and Glacier, and outline a basic agentic application.
+* Practice S3 and EC2 basics and compare EBS snapshots with S3 Glacier archival storage.
+* Summarize insights from AWS Cloud & AI Day and describe Bedrock, SageMaker and basic agentic application concepts.
+* Practice Linux access and permissions and revisit a read-only AWS CLI command.

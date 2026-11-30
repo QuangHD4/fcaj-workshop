@@ -1,14 +1,13 @@
 ---
 title: "Nhật ký công việc"
-date: 2024-01-01
+date: 2026-11-30
 weight: 1
 chapter: false
 pre: " <b> 1. </b> "
 ---
 
-Nhật ký này là bản dự thảo cho chương trình 12 tuần, bắt đầu từ ngày 2026-09-14 và được điền đến hết ngày 2026-11-24. Nội dung được sắp xếp từ thứ Hai đến thứ Sáu; thời lượng học và làm việc thông thường ước tính khoảng 4 giờ mỗi ngày.
+Nhật ký này là bản dự thảo cho chương trình 12 tuần, bắt đầu từ ngày 2026-09-14 và được điền đến hết ngày 2026-11-27. Nội dung được sắp xếp từ thứ Hai đến thứ Sáu.
 
-Từ ngày 2026-11-02 đến 2026-11-23, thời gian được chia đều giữa học tập và phát triển TINA cục bộ. Ngày 2026-11-24 áp dụng tỷ lệ 20% học tập, 30% phát triển cục bộ và 50% di chuyển lên đám mây. Các mục 📝 TODO và ☁️ TODO đánh dấu thông tin TINA cần bổ sung; mục tiêu và kết quả dưới đây là dự kiến, cần xác nhận theo công việc thực tế.
 
 **Tuần 1:** [Định hướng, thiết lập tài khoản và nền tảng đám mây](1.1-week1/)
 
@@ -30,6 +29,6 @@ Từ ngày 2026-11-02 đến 2026-11-23, thời gian được chia đều giữa
 
 **Tuần 10:** [Phát triển TINA cục bộ và các tình huống thực tế](1.10-week10/)
 
-**Tuần 11:** [Ôn tình huống và lập kế hoạch di chuyển](1.11-week11/)
+**Tuần 11:** [Ôn tình huống, hoàn thiện TINA và tài liệu workshop](1.11-week11/)
 
 **Tuần 12:** [Tuần 12](1.12-week12/)

@@ -1,14 +1,12 @@
 ---
 title: "Worklog"
-date: 2024-01-01
+date: 2026-11-30
 weight: 1
 chapter: false
 pre: " <b> 1. </b> "
 ---
 
-This worklog is a draft for a 12-week program, starting on 2026-09-14 and filled through 2026-11-24. Entries run from Monday to Friday; ordinary learning and project work is estimated at approximately four hours per day.
-
-From 2026-11-02 through 2026-11-23, time is divided equally between learning and local TINA development. On 2026-11-24, the allocation is 20% learning, 30% local development and 50% cloud migration. The 📝 TODO and ☁️ TODO markers identify missing TINA details; the objectives and outcomes are planned and should be confirmed against the actual work.
+This worklog is a draft for a 12-week program, starting on 2026-09-14 and filled through 2026-11-27. Entries run from Monday to Friday.
 
 **Week 1:** [Orientation, account setup and cloud foundations](1.1-week1/)
 
@@ -30,6 +28,6 @@ From 2026-11-02 through 2026-11-23, time is divided equally between learning and
 
 **Week 10:** [Local TINA development and case studies](1.10-week10/)
 
-**Week 11:** [Case-study review and migration planning](1.11-week11/)
+**Week 11:** [Case studies, TINA refinement and workshop submission](1.11-week11/)
 
 **Week 12:** [Week 12](1.12-week12/)
