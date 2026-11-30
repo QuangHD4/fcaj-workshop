@@ -1,0 +1,11 @@
+{{- $file := .Get "file" -}}
+{{- $description := .Get "description" -}}
+{{- $path := printf "images/5-Workshop/tina/%s" $file -}}
+{{- if fileExists (printf "static/%s" $path) -}}
+<figure>
+  <img src="{{ $path | relURL }}" alt="{{ $description }}" loading="lazy">
+  <figcaption>{{ $description }}</figcaption>
+</figure>
+{{- else -}}
+{{- warnf "Workshop screenshot not found: %s (%s)" $path .Position -}}
+{{- end -}}

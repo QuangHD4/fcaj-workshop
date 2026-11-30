@@ -1,0 +1,12 @@
+{{- $path := .Get "path" -}}
+{{- $label := .Get "label" | default $path -}}
+{{- if fileExists (printf "static/%s" $path) -}}
+<a href="{{ $path | relURL }}" download>{{ $label }}</a>
+{{- else -}}
+{{- warnf "Workshop file not found: %s (%s)" $path .Position -}}
+{{- if eq .Page.Language.Lang "vi" -}}
+<span>{{ $label }} (tệp chưa có sẵn)</span>
+{{- else -}}
+<span>{{ $label }} (file unavailable)</span>
+{{- end -}}
+{{- end -}}
