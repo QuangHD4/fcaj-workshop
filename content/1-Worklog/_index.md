@@ -30,4 +30,4 @@ This worklog is a draft for a 12-week program, starting on 2026-09-14 and filled
 
 **Week 11:** [Case studies, TINA refinement and workshop submission](1.11-week11/)
 
-**Week 12:** [Week 12](1.12-week12/)
+**Week 12:** [(Until Monday) Finish demo video and workshop submission](1.12-week12/)

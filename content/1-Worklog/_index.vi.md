@@ -31,4 +31,4 @@ Nhật ký này là bản dự thảo cho chương trình 12 tuần, bắt đầ
 
 **Tuần 11:** [Ôn tình huống, hoàn thiện TINA và tài liệu workshop](1.11-week11/)
 
-**Tuần 12:** [Tuần 12](1.12-week12/)
+**Tuần 12:** [(Tới thứ 2) Hoàn thành video demo và nộp workshop](1.12-week12/)
